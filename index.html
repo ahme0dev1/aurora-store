@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURORA | أحدث صيحات الموضة العصرية</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        <p>🔥 شحن مجاني للطلبات التي تزيد عن 1000 جنيه | استرجاع مجاني خلال 14 يوم</p>
+    </div>
+
+    <header class="header" id="header">
+        <div class="logo">AURORA<span>.</span></div>
+        <nav class="navbar">
+            <a href="#home" class="active">الرئيسية</a>
+            <a href="#shop">المتجر</a>
+            <a href="#features">مميزاتنا</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+        <div class="header-actions">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عما تريده...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="cart-icon" id="cartBtn">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <span class="badge">مجموعة الشتاء والعصر الجديد</span>
+            <h1>أعد تعريف أناقتك بأسلوب لا يُنسى</h1>
+            <p>تصاميم فريدة صنعت خصيصاً لأولئك الذين يفضلون التميز في كل تفصيلة.</p>
+            <div class="hero-btns">
+                <a href="#shop" class="btn primary-btn">تسوق المجموعة الآن</a>
+                <a href="#features" class="btn secondary-btn">اعرف المزيد</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>شحن سريع وآمن</h3>
+            <p>توصيل سريع لجميع المحافظات حتى باب منزلك</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>دفع إلكتروني آمن</h3>
+            <p>طرق دفع متعددة وآمنة 100%</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-solid fa-rotate-left"></i>
+            <h3>استبدال واسترجاع</h3>
+            <p>مرونة كاملة في إرجاع المنتجات خلال 14 يوم</p>
+        </div>
+    </section>
+
+    <section class="shop" id="shop">
+        <div class="section-title" data-aos="fade-up">
+            <h2>تشكيلة الموسم الجديد</h2>
+            <p>اختر ما يعبر عن شخصيتك من أحدث التصاميم العالمية</p>
+        </div>
+
+        <div class="filter-buttons" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="men">رجالي</button>
+            <button class="filter-btn" data-filter="women">نسائي</button>
+            <button class="filter-btn" data-filter="accessories">إكسسوارات</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            </div>
+    </section>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>حقيبة التسوق الخاصة بك</h3>
+            <i class="fa-solid fa-xmark" id="closeCart"></i>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">عربة التسوق فارغة حالياً</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>المجموع الكلي:</span>
+                <span id="cartTotal">0 جنيه</span>
+            </div>
+            <button class="checkout-btn">إتمام عملية الشراء</button>
+        </div>
+    </div>
+
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-col" data-aos="fade-up">
+                <h3>AURORA<span>.</span></h3>
+                <p>وجهتك الأولى للموضة والملابس العصرية الراقية. جودة لا تُضاهى وتصميمات تلبي تطلعاتك.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <h4>روابط سريعة</h4>
+                <a href="#home">الرئيسية</a>
+                <a href="#shop">المتجر</a>
+                <a href="#features">مميزاتنا</a>
+                <a href="#contact">اتصل بنا</a>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h4>تواصل معنا</h4>
+                <p><i class="fa-solid fa-phone"></i> +20 1000000000</p>
+                <p><i class="fa-solid fa-envelope"></i> support@aurora-brand.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> القاهرة، مصر</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>جميع الحقوق محفوظة © 2026 AURORA BRAND</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
