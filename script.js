@@ -1,4 +1,4 @@
-// قاعدة بيانات المنتجات بتصاميم وصور عالمية عالية الجودة
+// بيانات المنتجات
 const products = [
     {
         id: 1,
@@ -56,7 +56,7 @@ const searchInput = document.getElementById('searchInput');
 
 let cart = [];
 
-// عرض المنتجات في الواجهة مع تأثير ظهور سلس
+// عرض المنتجات
 function displayProducts(productsToDisplay) {
     productsGrid.innerHTML = '';
     if (productsToDisplay.length === 0) {
@@ -84,10 +84,10 @@ function displayProducts(productsToDisplay) {
     });
 }
 
-// عرض المنتجات عند التحميل
+// عرض أولي
 displayProducts(products);
 
-// نظام الفلترة التفاعلي
+// الفلترة
 filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
         filterBtns.forEach(b => b.classList.remove('active'));
@@ -103,14 +103,14 @@ filterBtns.forEach(btn => {
     });
 });
 
-// نظام البحث الحي الفوري (Live Search)
+// البحث الحي
 searchInput.addEventListener('input', (e) => {
     const term = e.target.value.toLowerCase().trim();
     const searchedProducts = products.filter(p => p.name.toLowerCase().includes(term));
     displayProducts(searchedProducts);
 });
 
-// فتح وإغلاق العربة الجانبية
+// فتح وقفل العربة
 cartBtn.addEventListener('click', () => {
     cartDrawer.classList.add('open');
 });
@@ -119,7 +119,7 @@ closeCart.addEventListener('click', () => {
     cartDrawer.classList.remove('open');
 });
 
-// إضافة منتج للسلة مع تحديث العداد
+// إضافة للسلة
 window.addToCart = function(id) {
     const product = products.find(p => p.id === id);
     const existingItem = cart.find(item => item.id === id);
@@ -134,7 +134,7 @@ window.addToCart = function(id) {
     cartDrawer.classList.add('open');
 };
 
-// تحديث محتويات حقيبة التسوق والحسابات
+// تحديث العربة
 function updateCart() {
     cartItemsContainer.innerHTML = '';
     let total = 0;
@@ -165,8 +165,9 @@ function updateCart() {
     cartTotal.textContent = `${total} جنيه`;
 }
 
-// حذف منتج من العربة
+// حذف من العربة
 window.removeFromCart = function(index) {
     cart.splice(index, 1);
     updateCart();
 };
+

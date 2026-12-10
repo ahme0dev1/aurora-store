@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# AURORA — واجهة متجر ملابس إلكتروني
+# AURORA: واجهة متجر ملابس إلكتروني
 
 واجهة متجر أزياء عربية بالكامل (RTL) بتصميم فاخر داكن مع لمسات ذهبية: صفحة واحدة تعرض المنتجات مع فلترة وبحث وعربة تسوق جانبية، ومهيّأة للموبايل.
 
@@ -64,13 +64,5 @@ python -m http.server 8000
 
 ## ملاحظات
 
-- المنتجات والأسعار بيانات تجريبية للعرض فقط.
-- صور المنتجات والخلفية من [Unsplash](https://unsplash.com/) وبتتحمّل من الإنترنت.
-- روابط السوشيال في الفوتر مؤقتة (`#`).
+- المنتجات والأسعار بيانات تجريبية، وروابط السوشيال في الفوتر مؤقتة (`#`).
 - العربة شغالة في المتصفح بس، مفيش باك إند ولا دفع فعلي.
-
-## English summary
-
-AURORA is a single-page Arabic (RTL) clothing store front-end built with plain HTML, CSS and JavaScript. It has a product grid driven by a JS array, category filters, live search, and a slide-out cart with running totals. No build step: open `index.html` or serve the folder with any static server.
-
-Live demo: https://ahme0dev1.github.io/aurora-store/
